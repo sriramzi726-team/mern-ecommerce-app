@@ -38,12 +38,6 @@ e-commerce/
 ├── models/
 ├── routes/
 
-
-
-##  Screenshots
-
-### Home Page
-![Home](./screenshots/home.png)
 ## ⚙️ Installation
 
 ### Clone Repository
